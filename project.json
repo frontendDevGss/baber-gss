@@ -1,0 +1,27 @@
+{
+  "overview": "A premium Malaysia-based barber shop website with a luxury black, gold, and white design. Features 6 fully responsive pages: Home, About, Services, Booking, Gallery, and Contact — built for elegance and ease of use.",
+  "features": [
+    "Hero section with tagline and Book Now CTA",
+    "Featured services showcase",
+    "Testimonials carousel",
+    "Gallery with lightbox modal",
+    "Booking form with validation",
+    "Services and pricing table",
+    "About Us brand story page",
+    "Contact page with map placeholder",
+    "Luxury black/gold/white design system",
+    "Fully responsive mobile-first layout"
+  ],
+  "category": "business",
+  "tags": [
+    "barber",
+    "luxury",
+    "malaysia",
+    "grooming",
+    "booking",
+    "services",
+    "gallery",
+    "gold"
+  ],
+  "last_updated": "2026-04-17T14:34:40.032Z"
+}
